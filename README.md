@@ -1,160 +1,132 @@
 <div align="center">
 
-# Akash Kumar Singh | Creative Developer · AI/ML Engineer · Founder & CEO @ Dilwado.com
+<!-- HERO PROFILE PHOTO -->
+<img src="assets/akash-kumar-singh-profile.jpg" alt="Akash Kumar Singh - Creative Developer, AI/ML Specialist & Founder @ Dilwado.com" width="135" height="135" style="border-radius: 50%; border: 4px solid #6366F1; box-shadow: 0px 8px 24px rgba(99, 102, 241, 0.4); object-fit: cover;" />
 
-<!-- SEO Entity Knowledge Graph & Schema Markup -->
-<!--
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Akash Kumar Singh",
-  "alternateName": ["Akash Singh", "Akash Singh SBU", "Akash Kumar Singh Ranchi", "Akash Singh Ranchi", "Akash Dilwado"],
-  "jobTitle": ["Founder & CEO", "Full-Stack Engineer", "AI/ML Specialist", "Placement Coordinator"],
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Dilwado.com",
-    "url": "https://dilwado.com"
-  },
-  "alumniOf": [
-    {
-      "@type": "CollegeOrUniversity",
-      "name": "Sarala Birla University",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Ranchi",
-        "addressRegion": "Jharkhand",
-        "addressCountry": "India"
-      }
-    },
-    {
-      "@type": "EducationalOrganization",
-      "name": "Loyola Convent School",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Ranchi",
-        "addressRegion": "Jharkhand"
-      }
-    }
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Ranchi",
-    "addressRegion": "Jharkhand",
-    "postalCode": "834001",
-    "addressCountry": "India"
-  },
-  "award": [
-    "Google Student Ambassador - Ranked Top 3 in Jharkhand",
-    "ISRO Certified - Bharatiya Antariksh Hackathon 2025",
-    "BIT Mesra Web3 Hackathon Winner - Best Tech & Best Innovation",
-    "Host - Tech Pragati 2026 (Sarala Birla University)",
-    "YouTube Silver Creator Award (100K+ Subscribers)"
-  ],
-  "knowsAbout": [
-    "Artificial Intelligence", "Machine Learning", "Physics-Informed Neural Networks",
-    "Full-Stack Web Development", "React 19", "Next.js", "TypeScript", "Python",
-    "FastAPI", "OpenCV", "PyTorch", "Kubernetes", "Cloud Computing"
-  ],
-  "url": "https://github.com/akashkumarsinghranchi",
-  "sameAs": [
-    "https://dilwado.com",
-    "https://linkedin.com/in/akashkumarsinghranchi",
-    "https://github.com/akashkumarsinghranchi/portfolio"
-  ]
-}
--->
+# Akash Kumar Singh
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=680&lines=Akash+Kumar+Singh+%E2%80%94+Creative+Developer+%26+Founder;AI%2FML+Engineer+%7C+Sarala+Birla+University+(SBU)+Ranchi;Founder+%26+CEO+%40+Dilwado.com;Google+Student+Ambassador+(Ranked+Top+3+in+Jharkhand);Host+of+Tech+Pragati+2026+(1%2C000%2B+Students);ISRO+Bharatiya+Antariksh+Hackathon+2025+Certified)](https://git.io/typing-svg)
+### 🚀 Creative Developer · Full-Stack & AI/ML Engineer · Founder & CEO @ [Dilwado.com](https://dilwado.com)
+**📍 Ranchi, Jharkhand, India &nbsp;·&nbsp; 🎓 Sarala Birla University (MCA '26, BCA '24)**
 
+<!-- DYNAMIC TYPING TERMINAL -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Akash+Kumar+Singh;Founder+%26+CEO+%40+Dilwado.com+(10K%2B+Users);AI%2FML+Engineer+%7C+Sarala+Birla+University+(SBU)+Ranchi;Google+Student+Ambassador+(Ranked+Top+3+in+Jharkhand);Flagship+Host+of+Tech+Pragati+2026+(1%2C000%2B+Students);ISRO+Bharatiya+Antariksh+Hackathon+2025+Certified;Elected+MCA+Placement+Coordinator+%26+IIC+Convener)](https://git.io/typing-svg)
+
+<!-- VISITOR & SOCIAL BADGES -->
 <p align="center">
-  <a href="https://dilwado.com"><img src="https://img.shields.io/badge/Platform-Dilwado.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Dilwado.com Official Platform" /></a>
-  <a href="https://github.com/akashkumarsinghranchi/portfolio"><img src="https://img.shields.io/badge/Portfolio%202026-Live%20Showcase-10B981?style=for-the-badge&logo=safari&logoColor=white" alt="Akash Kumar Singh Portfolio" /></a>
-  <a href="https://linkedin.com/in/akashkumarsinghranchi"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Kumar%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Akash Kumar Singh LinkedIn" /></a>
-  <a href="mailto:dilwadodotcom@gmail.com"><img src="https://img.shields.io/badge/Email-dilwadodotcom%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Akash Kumar Singh" /></a>
+  <img src="https://komarev.com/ghpvc/?username=akashkumarsinghranchi&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
+  <a href="https://dilwado.com"><img src="https://img.shields.io/badge/Enterprise-Dilwado.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Dilwado.com Platform" /></a>
+  <a href="https://github.com/akashkumarsinghranchi/portfolio"><img src="https://img.shields.io/badge/Portfolio%202026-Interactive%20Showcase-10B981?style=for-the-badge&logo=safari&logoColor=white" alt="Live Portfolio 2026" /></a>
+  <a href="https://linkedin.com/in/akashkumarsinghranchi"><img src="https://img.shields.io/badge/LinkedIn-Akash%20Kumar%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Connection" /></a>
+  <a href="mailto:dilwadodotcom@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Email" /></a>
 </p>
 
+<!-- AVAILABILITY STATUS -->
 <p align="center">
-  <b>📍 Ranchi, Jharkhand, India &nbsp;·&nbsp; 🎓 Sarala Birla University (MCA '26, BCA '24) &nbsp;·&nbsp; 🏢 Dilwado.com</b>
+  <b>🟢 Open to High-Impact Full-Stack / AI Roles, Strategic Collaborations & Technical Consulting</b>
 </p>
 
 ---
 
 </div>
 
-## 📌 Executive Summary & Identity Verification
+<!-- INTERACTIVE TERMINAL BIO -->
+<details open>
+<summary><b>💻 Click to View Interactive Developer Terminal (<code>akash --profile --verbose</code>)</b></summary>
 
-**Akash Kumar Singh** is a technology entrepreneur, AI/ML engineer, and creative full-stack developer based in **Ranchi, Jharkhand, India**. He is the **Founder & CEO of [Dilwado.com](https://dilwado.com)**, a leading hyper-local service and e-commerce platform serving over 10,000+ students and customers across Jharkhand.
+```zsh
+$ akash --whoami
+{
+  "name": "Akash Kumar Singh",
+  "alias": ["Akash Singh", "Akash Singh SBU", "Akash Dilwado"],
+  "roles": ["Founder & CEO @ Dilwado.com", "Full-Stack Engineer", "AI/ML Specialist", "SBU Placement Coordinator"],
+  "headquarters": "Ranchi, Jharkhand, India",
+  "education": {
+    "university": "Sarala Birla University (SBU), Ranchi",
+    "degrees": ["MCA (2024-2026) - Placement Coordinator & IIC Convener", "BCA (2021-2024) - Academic Honors"],
+    "school": "Loyola Convent School, Ranchi (Elected Head Boy & House Prefect)"
+  },
+  "community_reach": "400,000+ developers, students, and digital creators across platforms",
+  "mission": "Building scalable software ecosystems and accessible AI engines that empower communities."
+}
 
-Currently completing his **Master of Computer Applications (MCA 2024–2026)** at **Sarala Birla University (SBU), Ranchi**, Akash serves as the **Placement Coordinator** for the MCA department and **Convener for the Institution's Innovation Council (IIC)**. He is a recognized **Google Student Ambassador (Ranked Top 3 in Jharkhand)**, certified by **ISRO** for the **Bharatiya Antariksh Hackathon 2025**, winner of the **BIT Mesra Web3 Hackathon**, and host of **Tech Pragati 2026** (attracting 1,000+ engineering delegates across 50+ institutions).
-
+$ akash --tech-stack
+Languages:  [Python, TypeScript, JavaScript, Java, C++, SQL, Bash]
+Frontend:   [React 19, Next.js 14, Vite, Tailwind CSS, Framer Motion, HTML5, CSS3]
+Backend:    [FastAPI, Node.js, Express, Django, REST APIs, GraphQL]
+AI / ML:    [PyTorch, OpenCV, TensorFlow, Google Gemini API, Hugging Face, LangChain]
+DevOps:     [Docker, Kubernetes, Redis, PostgreSQL, Git, GitHub Actions, Vercel]
 ```
-┌────────────────────────────────────────────────────────────────────────────────────────┐
-│  PRIMARY ENTITY IDENTIFIERS & SEARCH DIRECTORY                                         │
-├──────────────────────────┬─────────────────────────────────────────────────────────────┤
-│  Full Name               │  Akash Kumar Singh                                          │
-│  Known In Tech / Media   │  Akash Singh (SBU) · Akash Singh Ranchi · Akash Dilwado     │
-│  Primary Institution     │  Sarala Birla University (SBU), Ranchi, Jharkhand           │
-│  Degree / Specialization │  MCA (2024–2026) · BCA (2021–2024) · AI & Distributed Cloud │
-│  School Alumni           │  Loyola Convent School, Ranchi (Elected Head Boy & Prefect) │
-│  Startup Enterprise      │  Founder & CEO @ Dilwado.com (Hyper-local Services)         │
-│  Official Portfolio      │  https://github.com/akashkumarsinghranchi/portfolio         │
-│  Location Coordinates    │  Ranchi, Jharkhand, India (Pin: 834001)                     │
-└──────────────────────────┴─────────────────────────────────────────────────────────────┘
-```
+</details>
 
 ---
 
-## 📸 Proof Gallery: Leadership, Awards & University Impact
+## 📸 Proof & Leadership Bento: Real-World Impact
 
 <div align="center">
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/akash-singh-tech-pragati-2026-sbu-ranchi.jpg" alt="Akash Kumar Singh hosting Tech Pragati 2026 at Sarala Birla University SBU Ranchi" width="100%" />
+      <img src="assets/akash-singh-tech-pragati-2026-sbu-ranchi.jpg" alt="Akash Kumar Singh Hosting Tech Pragati 2026 at Sarala Birla University SBU Ranchi" width="100%" />
       <br/>
       <b>🎤 Host: Tech Pragati 2026</b>
       <br/>
-      <i>Sarala Birla University (SBU), Ranchi · 1,000+ Students · 50+ Institutions</i>
+      <i>Convened 1,000+ engineering students and 50+ institutional leaders at SBU Ranchi</i>
     </td>
     <td width="50%" align="center">
-      <img src="assets/akash-singh-google-student-ambassador-top3-jharkhand.jpeg" alt="Akash Kumar Singh Google Student Ambassador GSA Ranked Top 3 in Jharkhand" width="100%" />
+      <img src="assets/akash-singh-google-student-ambassador-top3-jharkhand.jpeg" alt="Akash Kumar Singh Google Student Ambassador Ranked Top 3 in Jharkhand" width="100%" />
       <br/>
       <b>🌟 Google Student Ambassador</b>
       <br/>
-      <i>Ranked Top 3 in Jharkhand for AI & Developer Community Leadership</i>
+      <i>Ranked <b>Top 3 in Jharkhand</b> for exceptional AI & developer community impact</i>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/akash-singh-isro-hackathon-certificate.jpeg" alt="Akash Kumar Singh ISRO Bharatiya Antariksh Hackathon 2025 Certificate of Acknowledgement" width="100%" />
+      <img src="assets/akash-singh-isro-hackathon-certificate.jpeg" alt="Akash Kumar Singh ISRO Bharatiya Antariksh Hackathon 2025 Certificate" width="100%" />
       <br/>
       <b>🛰️ ISRO Certified Innovator</b>
       <br/>
       <i>Bharatiya Antariksh Hackathon 2025 (Space & Geo-Spatial AI)</i>
     </td>
     <td width="50%" align="center">
-      <img src="assets/akash-singh-bit-mesra-hackathon-winner.jpeg" alt="Akash Kumar Singh BIT Mesra Hackathon Winner Best Tech Architecture" width="100%" />
+      <img src="assets/akash-singh-bit-mesra-hackathon-winner.jpeg" alt="Akash Kumar Singh BIT Mesra Hackathon Winner Trophy Best Tech Architecture" width="100%" />
       <br/>
       <b>🏆 BIT Mesra Hackathon Winner</b>
       <br/>
-      <i>2nd Prize vs. Premier Tech Institutes (NIT, MIT, IIIT)</i>
+      <i>2nd Prize vs. Premier Tech Institutes (NIT, MIT, IIIT) for Web3 Innovation</i>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/akash-kumar-singh-dilwado-founder.jpeg" alt="Akash Kumar Singh Founder and CEO at Dilwado.com Ranchi Jharkhand" width="100%" />
+      <img src="assets/akash-singh-bit-mesra-newspaper-headline.jpeg" alt="Akash Kumar Singh Front-Page Newspaper Headline for Hackathon Victory in Dainik Jagran and Prabhat Khabar" width="100%" />
       <br/>
-      <b>🏢 Dilwado.com Flagship Platform</b>
+      <b>📰 State Newspaper Headlines</b>
       <br/>
-      <i>Hyper-Local Services & E-Commerce Aggregator · 10K+ Active Users</i>
+      <i>Front-page state media recognition in <b>Dainik Jagran</b>, <b>Prabhat Khabar</b> & <b>Hindustan</b></i>
     </td>
     <td width="50%" align="center">
-      <img src="assets/akash-singh-sbu-placement-coordinator.jpeg" alt="Akash Kumar Singh Sarala Birla University MCA Placement Coordinator Ranchi" width="100%" />
+      <img src="assets/akash-singh-keynote-speaker-auditorium.jpeg" alt="Akash Kumar Singh Keynote Speaker Address at Sarala Birla University Auditorium" width="100%" />
       <br/>
-      <b>🎓 SBU Placement Coordinator</b>
+      <b>🎙️ Keynote Speaker & Convener</b>
       <br/>
-      <i>Department of MCA & Computer Science · Sarala Birla University Ranchi</i>
+      <i>Delivering university keynote on AI architectures at Sarala Birla University Auditorium</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/akash-kumar-singh-dilwado-founder.jpeg" alt="Akash Kumar Singh Founder and CEO of Dilwado.com Platform" width="100%" />
+      <br/>
+      <b>🏢 Dilwado.com Flagship Ecosystem</b>
+      <br/>
+      <i>Hyper-Local Services & E-Commerce Platform · 10,000+ Active Students & Customers</i>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/akash-singh-youtube-silver-button.jpeg" alt="Akash Kumar Singh YouTube Silver Creator Play Button 100K Subscribers" width="100%" />
+      <br/>
+      <b>🥈 YouTube Silver Creator Award</b>
+      <br/>
+      <i>100K+ Official Silver Play Button & 400K+ Digital Community Reach</i>
     </td>
   </tr>
 </table>
@@ -163,47 +135,63 @@ Currently completing his **Master of Computer Applications (MCA 2024–2026)** a
 
 ---
 
-## 🏛️ Academic & Institutional Background
-
-### 🎓 **Sarala Birla University (SBU), Ranchi**
-- **Master of Computer Applications (MCA)** — *2024 to 2026*
-- **Bachelor of Computer Applications (BCA)** — *2021 to 2024*
-- **Elected MCA Placement Coordinator (SPC)**: Managing corporate campus placements, recruiting drives, and tech interview training for students.
-- **IIC Convener (Institution's Innovation Council)**: Spearheading 20+ entrepreneurship summits, hackathons, and design-thinking bootcamps under the Ministry of Education Innovation Cell (MIC).
-- **Academic & Hackathon Honors**: Highest technical distinction in Distributed Systems, Artificial Intelligence, and Cloud Architecture.
-
-### 🏫 **Loyola Convent School, Ranchi**
-- **School Alumni Trajectory**: Class Monitor &rarr; House Prefect &rarr; **Deputy Head Boy (2021)**.
-- Led the student council across inter-school debates, science congresses, and administrative ceremonies.
-
----
-
-## 🛠️ Technology Capabilities & Engineering Stack
+## 🏆 GitHub Trophies & Live Metrics
 
 <div align="center">
 
-### 🧠 AI, Machine Learning & Computer Vision
+<img src="https://github-profile-trophy.vercel.app/?username=akashkumarsinghranchi&theme=radical&no-frame=true&margin-w=4" alt="Akash's GitHub Trophies" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=akashkumarsinghranchi&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Akash's GitHub Stats" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=akashkumarsinghranchi&theme=radical&hide_border=true" alt="Akash's Streak Stats" width="48%" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashkumarsinghranchi&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
+
+</div>
+
+---
+
+## 🛠️ Complete Engineering Capabilities
+
+<div align="center">
+
+### 💻 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### 🌐 Frontend & UI/UX
+![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js 14](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
+
+### ⚙️ Backend & Architecture
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+### 🧠 AI / Machine Learning & Computer Vision
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini_API-8E75C2?style=for-the-badge&logo=google-gemini&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75C2?style=for-the-badge&logo=google-gemini&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
 
-### 💻 Full-Stack Web & Mobile Architecture
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Android_Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-### 🗄️ Cloud, Distributed Systems & Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+### 🗄️ Cloud, Distributed Systems & DevOps
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -212,57 +200,82 @@ Currently completing his **Master of Computer Applications (MCA 2024–2026)** a
 
 ---
 
-## 🏆 Flagship Open-Source Repositories
+## 🌟 Interactive Flagship Project Showcases
 
-| Repository | Focus & Innovation | Technologies | Verified Link |
-| :--- | :--- | :--- | :--- |
-| **[EndoTwin](https://github.com/akashkumarsinghranchi/EndoTwin)** | Federated Physics-Informed Neural Network (PINN) Digital Twin for Early Detection & Progression of Endometriosis | `PyTorch` `Streamlit` `Docker` `K8s` | [View Repository ↗](https://github.com/akashkumarsinghranchi/EndoTwin) |
-| **[FraudGuard Pro](https://github.com/akashkumarsinghranchi/FraudGuard-Pro---AI-Powered-Fraud-Prevention-Ecosystem)** | Real-time financial transaction fraud prevention engine executing deep learning anomaly scoring in <12ms | `Python` `FastAPI` `Redis` `Scikit-learn` | [View Repository ↗](https://github.com/akashkumarsinghranchi/FraudGuard-Pro---AI-Powered-Fraud-Prevention-Ecosystem) |
-| **[LegalBuddy-AIRAVATA](https://github.com/akashkumarsinghranchi/LegalBuddy-AIRAVATA)** | Voice-activated conversational AI legal assistant unifying Indian law & Augmented Reality case guidance | `JavaScript` `NLP` `AR` `Generative AI` | [View Repository ↗](https://github.com/akashkumarsinghranchi/LegalBuddy-AIRAVATA) |
-| **[krishi-palm](https://github.com/akashkumarsinghranchi/krishi-palm)** | Edge computer vision & multi-spectral foliar disease diagnostic engine for palm agriculture | `OpenCV` `TensorFlow` `Python` `MobileNet` | [View Repository ↗](https://github.com/akashkumarsinghranchi/krishi-palm) |
-| **[Repurpose-IQ](https://github.com/akashkumarsinghranchi/Repurpose-IQ)** | AI engine for automated long-form video analysis, viral hook extraction & short-form content generation | `Python` `Whisper` `FFmpeg` `NLP` | [View Repository ↗](https://github.com/akashkumarsinghranchi/Repurpose-IQ) |
-| **[Prompt Engineering Mastery](https://github.com/akashkumarsinghranchi/Prompt-Engineering-Mastery-Complete-AI-Course)** | Comprehensive 15-module open-source curriculum taking developers from prompt basics to production agents | `Markdown` `Python` `LLM Systems` | [View Repository ↗](https://github.com/akashkumarsinghranchi/Prompt-Engineering-Mastery-Complete-AI-Course) |
-| **[RAAHI-AI](https://github.com/akashkumarsinghranchi/RAAHI-AI)** | Intelligent geo-spatial AI travel companion generating dynamic itineraries & budget breakdowns | `Next.js` `TypeScript` `Geo-Spatial AI` | [View Repository ↗](https://github.com/akashkumarsinghranchi/RAAHI-AI) |
-| **[AADHAAR-Suraksha](https://github.com/akashkumarsinghranchi/AADHAAR-Suraksha)** | Zero-Knowledge cryptographic hashing & AI anomaly detection for identity privacy verification | `Python` `Cryptography` `Security AI` | [View Repository ↗](https://github.com/akashkumarsinghranchi/AADHAAR-Suraksha) |
+<details open>
+<summary><b>🩺 1. EndoTwin — Federated PINN Healthcare AI Digital Twin</b></summary>
+
+> **Early Prediction & Progression Monitoring of Endometriosis via Federated Learning & Physics-Informed Neural Networks.**
+
+- 🧬 **Biological Constraint Modeling:** Incorporates Estradiol and CA-125 hormonal dynamics via PINNs.
+- 🤝 **Privacy-Preserving Federated Architecture:** Distributed Flower clients train models across hospital nodes without sharing raw patient data.
+- 📊 **Dynamic 3D Simulation:** Interactive 3D visual mapping of the uterus structure and lesion progression over time via a Streamlit dashboard.
+- 🔗 **Repository:** [github.com/akashkumarsinghranchi/EndoTwin](https://github.com/akashkumarsinghranchi/EndoTwin)
+</details>
+
+<details>
+<summary><b>🛡️ 2. FraudGuard Pro — Real-Time Deep Learning Threat Prevention</b></summary>
+
+> **Enterprise financial fraud prevention engine processing risk scoring in under 12ms.**
+
+- ⚡ **Ultra-Low Latency:** Async ingestion pipeline built on FastAPI and Redis feature caching.
+- 🧠 **Ensemble Anomaly Engine:** Blends Isolation Forests, Autoencoders, and XGBoost classifiers.
+- 🔐 **Configurable Thresholds:** Real-time continuous transaction scoring with automated alert dispatching.
+- 🔗 **Repository:** [github.com/akashkumarsinghranchi/FraudGuard-Pro](https://github.com/akashkumarsinghranchi/FraudGuard-Pro---AI-Powered-Fraud-Prevention-Ecosystem)
+</details>
+
+<details>
+<summary><b>⚖️ 3. LegalBuddy-AIRAVATA — Voice-Activated AR Legal AI</b></summary>
+
+> **Voice-activated AI legal assistant unifying Indian jurisprudence with multi-lingual NLP and Augmented Reality overlays.**
+
+- 🎤 **Voice-Activated Conversational Law:** Multi-lingual querying in English, Hindi, and regional dialects.
+- 📜 **Indian Precedent Search:** Semantic indexing across IPC, CrPC, Bharatiya Nyaya Sanhita, and Supreme Court judgments.
+- 🥽 **AR Document Analysis:** Real-time visual overlay highlighting critical clauses, dispute liabilities, and statutory risks.
+- 🔗 **Repository:** [github.com/akashkumarsinghranchi/LegalBuddy-AIRAVATA](https://github.com/akashkumarsinghranchi/LegalBuddy-AIRAVATA)
+</details>
+
+<details>
+<summary><b>🌴 4. Krishi-Palm — Crop Disease Computer Vision AI</b></summary>
+
+> **Edge-deployable computer vision diagnostic system identifying palm crop diseases and foliar pathology.**
+
+- 🌴 **Multi-Spectral Leaf Analysis:** Real-time segmentation of leaf spot, bud rot, and nutrient deficiency in palm trees.
+- 📱 **Edge Optimized:** Lightweight MobileNetV3 / TFLite quantized models running under 45ms per frame on mobile & IoT cameras.
+- 🔗 **Repository:** [github.com/akashkumarsinghranchi/krishi-palm](https://github.com/akashkumarsinghranchi/krishi-palm)
+</details>
+
+<details>
+<summary><b>🎬 5. Repurpose-IQ — Viral Video Highlight AI</b></summary>
+
+> **Intelligent AI engine that extracts high-retention highlights and generates short-form clips (Reels / Shorts) automatically.**
+
+- 🎙️ **Speech-to-Text Diarization:** High-precision transcription using Whisper with speaker recognition.
+- 🎯 **Viral Hook Scorer:** Evaluates emotional cadence and viewer retention predictions.
+- 📐 **Dynamic 9:16 Smart Re-framing:** Auto-focuses on speakers using computer vision face tracking.
+- 🔗 **Repository:** [github.com/akashkumarsinghranchi/Repurpose-IQ](https://github.com/akashkumarsinghranchi/Repurpose-IQ)
+</details>
 
 ---
 
-## 📰 Media Proof & State Press Recognition
+## 📈 Trajectory Timeline: From School Leader to Tech Founder
 
-Akash Kumar Singh’s student innovations, hackathon triumphs, and entrepreneurship have been featured across leading state print newspapers in Jharkhand:
-- **Dainik Jagran (दैनिक जागरण)**: Front-page coverage for youth technological innovation and campus leadership in Ranchi.
-- **Prabhat Khabar (प्रभात खबर)**: Featured profile on building [Dilwado.com](https://dilwado.com) and winning inter-state technical hackathons.
-- **Hindustan (हिन्दुस्तान)**: Coverage as Host of Tech Pragati 2026 at Sarala Birla University and state-level digital ambassador achievements.
-
----
-
-## 📊 Live GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=akashkumarsinghranchi&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Akash Kumar Singh GitHub Contributions & Stats" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=akashkumarsinghranchi&theme=radical&hide_border=true" alt="Akash Kumar Singh GitHub Streak Stats" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashkumarsinghranchi&layout=compact&theme=radical&hide_border=true" alt="Akash Kumar Singh Most Used Programming Languages" width="48%" />
-
-</div>
+```
+2021  •  Loyola Convent School, Ranchi — Elected Deputy Head Boy & House Prefect
+2022  •  Launched First Android App on Google Play Store (Uthoob)
+2023  •  Achieved YouTube Silver Creator Play Button (100K+ Subscribers, 400K+ Network)
+2024  •  Graduated BCA with Academic Distinction from Sarala Birla University (SBU)
+2024  •  Google Student Ambassador (GSA) — Ranked Top 3 in Jharkhand State
+2025  •  ISRO Certified — Bharatiya Antariksh Hackathon (Space & Geo-Spatial AI)
+2025  •  BIT Mesra Web3 Hackathon — 2nd Prize Winner vs. NITs, IIITs & MITs
+2026  •  Flagship Host of Tech Pragati 2026 (1,000+ Students, 50+ Institutions)
+2026  •  Elected Placement Coordinator for MCA at Sarala Birla University (SBU)
+2026  •  Scaling Dilwado.com to 10,000+ Active Users across Jharkhand
+```
 
 ---
 
-## 🌐 Search Engine Optimization & Knowledge Entity Index
-
-*This section provides semantic topic keywords for search crawlers (Google, Bing, DuckDuckGo) and Answer Engines (ChatGPT, Gemini, Perplexity):*
-
-- **Identity Queries**: `Akash Kumar Singh`, `Akash Singh`, `Akash Singh Ranchi`, `Akash Singh SBU`, `Akash Kumar Singh Sarala Birla University`, `Akash Singh Dilwado`, `Akash Kumar Singh Developer`.
-- **Institution & Location**: `Sarala Birla University Ranchi`, `SBU Ranchi MCA`, `SBU Placement Coordinator`, `Loyola Convent School Ranchi Alumni`, `Tech Pragati 2026 SBU`, `Developers in Ranchi Jharkhand`.
-- **Technical Domains**: `AI ML Engineer Ranchi`, `Full-Stack Developer Jharkhand`, `PyTorch Computer Vision`, `Federated Learning PINN`, `FastAPI React Developer`, `Prompt Engineering Mastery Akash`.
-- **Founder & Products**: `Dilwado.com Founder`, `Dilwado Services Ranchi`, `EndoTwin GitHub`, `FraudGuard Pro GitHub`, `Akash Kumar Singh Portfolio 2026`.
-
----
-
-## 📬 Contact & Professional Verification
+## 📬 Let's Connect & Collaborate!
 
 <div align="center">
 
@@ -271,6 +284,12 @@ Akash Kumar Singh’s student innovations, hackathon triumphs, and entrepreneurs
 [![Email](https://img.shields.io/badge/Email-dilwadodotcom%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dilwadodotcom@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-akashkumarsinghranchi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akashkumarsinghranchi)
 [![Portfolio](https://img.shields.io/badge/Portfolio%202026-Interactive%20Showcase-10B981?style=for-the-badge&logo=safari&logoColor=white)](https://github.com/akashkumarsinghranchi/portfolio)
+
+<br/>
+
+<p align="center">
+  <b>⭐ Star any repository you like — your support means the world! ⭐</b>
+</p>
 
 <p align="center">
   <i>"Turning ambitious technical concepts into high-reliability, beautiful software systems."</i>
