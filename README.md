@@ -13,10 +13,15 @@
 <!-- ACTION BADGES & VISITOR COUNTER -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=akashkumarsinghranchi&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
-  <a href="https://dilwado.com"><img src="https://img.shields.io/badge/Startup-Dilwado.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Dilwado Platform" /></a>
+  <a href="https://dilwado.com"><img src="https://img.shields.io/badge/Enterprise-Dilwado.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Dilwado Platform" /></a>
   <a href="https://github.com/akashkumarsinghranchi/portfolio"><img src="https://img.shields.io/badge/Portfolio%202026-Live%20Showcase-10B981?style=for-the-badge&logo=safari&logoColor=white" alt="Live Portfolio" /></a>
   <a href="https://linkedin.com/in/akashkumarsinghranchi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" /></a>
   <a href="mailto:dilwadodotcom@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact" /></a>
+</p>
+
+<!-- AVAILABILITY STATUS -->
+<p align="center">
+  <b>🟢 Open to Software Engineer (SDE), Full-Stack & AI Systems Roles · Technical Consulting & Strategic Collaborations</b>
 </p>
 
 ---
@@ -48,6 +53,20 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 
 ---
 
+## 🌐 Live Platforms, Web Engines & Google Play Store Releases
+
+| Live Platform / Application | Focus & Architecture | Access Link |
+| :--- | :--- | :---: |
+| **Dilwado.com** | Hyper-local multi-vendor e-commerce & verified service aggregator serving 10,000+ users | [dilwado.com ↗](https://dilwado.com) |
+| **Chat With Akash** | Conversational AI interface powered by Google Gemini API with multi-turn context | [chatwithakash.dilwado.com ↗](https://chatwithakash.dilwado.com) |
+| **Smart Google Search Tool** | Precision query builder translating plain text into advanced search operators | [smartsearch.dilwado.com ↗](https://smartsearch.dilwado.com) |
+| **WallIT (Google Play Store)** | Hardware-accelerated OpenGL 4K live wallpaper engine with battery-aware scaling | [Play Store App ↗](https://play.google.com/store/apps/details?id=com.dilwado.wallit) |
+| **YouPlay (Google Play Store)** | Real-time WebSocket distributed video synchronization and live room chat on Android | [Play Store App ↗](https://play.google.com/store/apps/details?id=com.dilwado.youplay) |
+| **Aakashdeep Foundation** | Non-profit web portal supporting community education and healthcare drives in Ranchi | [View Portal ↗](https://aakashdeepfoundation.netlify.app/) |
+| **Akash Portfolio 2026** | Interactive neo-brutalist portfolio featuring FlowFest 3D press deck and WebLLM | [Live Showcase ↗](https://github.com/akashkumarsinghranchi/portfolio) |
+
+---
+
 ## 📸 Comprehensive Proof & Achievements Bento
 
 ### 🏛️ 1. University Leadership & Keynote Addresses (Sarala Birla University, Ranchi)
@@ -63,6 +82,11 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 | :---: | :---: |
 | <img src="assets/card-sbu-placement.png" width="100%" alt="Akash Kumar Singh Sarala Birla University MCA Placement Coordinator Ranchi" /> | <img src="assets/card-vc-praise.png" width="100%" alt="Akash Kumar Singh Vice Chancellor SBU Praise and Commendation Letter" /> |
 | *Managing campus placement drives & corporate recruiting* | *Official commendation from SBU Vice Chancellor for leadership* |
+
+| 🎤 Freshers Induction Host | 💡 Student Innovation Cell Convener |
+| :---: | :---: |
+| <img src="assets/card-fresher-host.png" width="100%" alt="Akash Kumar Singh Freshers Induction Host at Sarala Birla University" /> | <img src="assets/card-iic-talk.png" width="100%" alt="Akash Kumar Singh Student Innovation Council Convener Address" /> |
+| *Anchored campus orientation for 800+ incoming engineers* | *Led innovation initiatives under Ministry of Education MIC* |
 
 </div>
 
@@ -81,6 +105,11 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 | :---: | :---: |
 | <img src="assets/card-bit-hackathon-trophy.png" width="100%" alt="Akash Kumar Singh BIT Mesra Hackathon Winner Trophy" /> | <img src="assets/card-sih-selected.png" width="100%" alt="Akash Kumar Singh Smart India Hackathon SIH Finalist SBU Selection" /> |
 | *2nd Prize Winner vs. Premier Tech Institutes (NIT, MIT, IIIT)* | *Selected for National Smart India Hackathon team representing SBU* |
+
+| 📋 SIH Coordinator Appointment Order | 🏅 Avishkaar State Innovation Top 10 |
+| :---: | :---: |
+| <img src="assets/card-sih-coordinator.png" width="100%" alt="Akash Kumar Singh Smart India Hackathon SBU Coordinator Appointment" /> | <img src="assets/card-avishkaar-top10.png" width="100%" alt="Akash Kumar Singh Avishkaar State Innovation Top 10 Distinction" /> |
+| *Official university order appointing SIH lead coordinator* | *Ranked among top 10 state innovations for engineering impact* |
 
 </div>
 
@@ -117,6 +146,11 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 | :---: | :---: |
 | <img src="assets/card-uthoob-playstore.png" width="100%" alt="Akash Kumar Singh First Android App Published on Google Play Store Uthoob" /> | <img src="assets/card-reel-31k-win.png" width="100%" alt="Akash Kumar Singh State Technical Content 1st Prize Winner 31K Cash Award" /> |
 | *First native Android application launched on Google Play* | *Won ₹31,000 first prize in state technical media competition* |
+
+| 📜 State Content Competition Winner Certificate | 🧠 MCA Advanced AI Masterclass |
+| :---: | :---: |
+| <img src="assets/card-reel-31k-cert.png" width="100%" alt="Akash Kumar Singh State Content Competition Winner Official Certificate" /> | <img src="assets/card-ai-masterclass.png" width="100%" alt="Akash Kumar Singh MCA Advanced AI Masterclass Mentor" /> |
+| *Official certificate of ₹31,000 state media win* | *Conducted deep learning & AI masterclass for postgraduate students* |
 
 </div>
 
