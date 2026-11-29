@@ -287,6 +287,9 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 | **[AkashDictionary](https://github.com/akashkumarsinghranchi/AkashDictionary)** | High-speed multi-language lexicographical semantic definition & phonetics search engine | `JavaScript` `REST API` `UI/UX` | [View Repo ↗](https://github.com/akashkumarsinghranchi/AkashDictionary) |
 | **[DO-IT-AKASH](https://github.com/akashkumarsinghranchi/DO-IT-AKASH)** | Priority-queue task automation, state persistence & distributed micro-workflow runner | `JavaScript` `Node.js` `Automation` | [View Repo ↗](https://github.com/akashkumarsinghranchi/DO-IT-AKASH) |
 | **[Python Terms Guide](https://github.com/akashkumarsinghranchi/python-terms-guide)** | Architectural guide & encyclopedia of Python internals, memory models, OOP & GIL | `Python` `Documentation` `Open Source` | [View Repo ↗](https://github.com/akashkumarsinghranchi/python-terms-guide) |
+| **[ChatWithAkash](https://github.com/akashkumarsinghranchi/ChatWithAkash)** | In-browser WebLLM conversational AI client powered by WebGPU, Qwen 2.5 & zero backend overhead | `WebGPU` `JavaScript` `Qwen 2.5` | [View Repo ↗](https://github.com/akashkumarsinghranchi/ChatWithAkash) |
+| **[NPTEL Java Elite 86%](https://github.com/akashkumarsinghranchi/NPTEL-Elite-Certification---Programming-in-Java)** | IIT Kharagpur Elite Java certification coursework, concurrency primitives, LRU cache & solutions | `Java 17` `Concurrency` `OOP` | [View Repo ↗](https://github.com/akashkumarsinghranchi/NPTEL-Elite-Certification---Programming-in-Java) |
+| **[Google Ads Search](https://github.com/akashkumarsinghranchi/Google-Ads-Search-Certified)** | Google Digital Academy certified specialist repository with automated bidding scripts & PPC tooling | `JavaScript` `Google Ads` `PPC` | [View Repo ↗](https://github.com/akashkumarsinghranchi/Google-Ads-Search-Certified) |
 
 ---
 
