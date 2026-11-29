@@ -202,13 +202,9 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 
 ---
 
-## 🏆 GitHub Metrics & Achievement Trophies
+## 📊 GitHub Analytics & Engineering Velocity
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=akashkumarsinghranchi&theme=radical&no-frame=true&margin-w=4" alt="Akash's GitHub Trophies" width="100%" />
-
-<br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=akashkumarsinghranchi&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Akash's GitHub Stats" width="48%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=akashkumarsinghranchi&theme=radical&hide_border=true" alt="Akash's Streak Stats" width="48%" />
