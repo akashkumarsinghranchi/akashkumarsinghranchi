@@ -48,24 +48,93 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 
 ---
 
-## 📸 Proof & Leadership Gallery
+## 📸 Comprehensive Proof & Achievements Bento
+
+### 🏛️ 1. University Leadership & Keynote Addresses (Sarala Birla University, Ranchi)
 
 <div align="center">
 
-| 🎤 Host: Tech Pragati 2026 (SBU Ranchi) | 🌟 Google Student Ambassador (Top 3 JH) |
+| 🎤 Host: Tech Pragati 2026 (SBU Ranchi) | 🎙️ Keynote Speaker: AI Architectures |
 | :---: | :---: |
-| <img src="assets/card-tech-pragati-2026.png" width="100%" alt="Akash Kumar Singh hosting Tech Pragati 2026 at Sarala Birla University SBU Ranchi" /> | <img src="assets/card-google-ambassador.png" width="100%" alt="Akash Kumar Singh Google Student Ambassador Top 3 in Jharkhand" /> |
-| *Convened 1,000+ students and 50+ institutional delegates* | *Ranked Top 3 in Jharkhand State for AI community leadership* |
+| <img src="assets/card-tech-pragati-2026.png" width="100%" alt="Akash Kumar Singh hosting Tech Pragati 2026 at Sarala Birla University SBU Ranchi" /> | <img src="assets/card-keynote-speaker.png" width="100%" alt="Akash Kumar Singh Keynote Speaker Address at Sarala Birla University Auditorium" /> |
+| *Convened 1,000+ students & 50+ institutional delegates* | *Delivered university keynote on AI systems in SBU Auditorium* |
 
-| 🛰️ ISRO Certified (Antariksh Hackathon 2025) | 🏆 BIT Mesra Hackathon Winner |
+| 🎓 MCA Placement Coordinator (SPC) | 📜 Vice Chancellor Commendation Letter |
 | :---: | :---: |
-| <img src="assets/card-isro-hackathon.png" width="100%" alt="Akash Kumar Singh ISRO Certificate of Acknowledgement Bharatiya Antariksh Hackathon 2025" /> | <img src="assets/card-bit-hackathon.png" width="100%" alt="Akash Kumar Singh BIT Mesra Hackathon Winner Trophy" /> |
-| *Certified by ISRO for Space & Geo-Spatial AI innovation* | *2nd Prize vs. Premier Technical Institutes (NIT, MIT, IIIT)* |
+| <img src="assets/card-sbu-placement.png" width="100%" alt="Akash Kumar Singh Sarala Birla University MCA Placement Coordinator Ranchi" /> | <img src="assets/card-vc-praise.png" width="100%" alt="Akash Kumar Singh Vice Chancellor SBU Praise and Commendation Letter" /> |
+| *Managing campus placement drives & corporate recruiting* | *Official commendation from SBU Vice Chancellor for leadership* |
 
-| 🏢 Founder & CEO: Dilwado.com (10K+ Users) | 🥈 YouTube Silver Creator Play Button (100K+) |
+</div>
+
+---
+
+### 🛰️ 2. National Hackathons & Space Innovation Honors
+
+<div align="center">
+
+| 🛰️ ISRO Certified (Antariksh Hackathon 2025) | 🌟 Google Student Ambassador (Top 3 JH) |
 | :---: | :---: |
-| <img src="assets/card-dilwado-founder.png" width="100%" alt="Akash Kumar Singh Founder and CEO at Dilwado.com Ranchi Jharkhand" /> | <img src="assets/card-youtube-silver.png" width="100%" alt="Akash Kumar Singh YouTube Silver Creator Play Button 100K Subscribers" /> |
-| *Hyper-local service & commerce platform across Jharkhand* | *100K+ Official Creator Award & 400K+ Digital Community Reach* |
+| <img src="assets/card-isro-hackathon.png" width="100%" alt="Akash Kumar Singh ISRO Certificate of Acknowledgement Bharatiya Antariksh Hackathon 2025" /> | <img src="assets/card-google-ambassador.png" width="100%" alt="Akash Kumar Singh Google Student Ambassador Top 3 in Jharkhand" /> |
+| *Certified by ISRO for Space & Geo-Spatial AI innovation* | *Ranked Top 3 in Jharkhand State for AI community leadership* |
+
+| 🏆 BIT Mesra Web3 Hackathon Winner | 💡 Smart India Hackathon (SIH) Finalist |
+| :---: | :---: |
+| <img src="assets/card-bit-hackathon-trophy.png" width="100%" alt="Akash Kumar Singh BIT Mesra Hackathon Winner Trophy" /> | <img src="assets/card-sih-selected.png" width="100%" alt="Akash Kumar Singh Smart India Hackathon SIH Finalist SBU Selection" /> |
+| *2nd Prize Winner vs. Premier Tech Institutes (NIT, MIT, IIIT)* | *Selected for National Smart India Hackathon team representing SBU* |
+
+</div>
+
+---
+
+### 📰 3. State Newspaper Headlines & Media Proof
+
+<div align="center">
+
+| 📰 Front-Page State Newspaper Headline | 📰 Prabhat Khabar State Feature Profile |
+| :---: | :---: |
+| <img src="assets/card-bit-newspaper.png" width="100%" alt="Akash Kumar Singh Front-Page Newspaper Headline for Hackathon Victory in Dainik Jagran" /> | <img src="assets/card-prabhat-khabar.png" width="100%" alt="Akash Kumar Singh Prabhat Khabar Newspaper Feature Profile for Dilwado.com" /> |
+| *Front-page coverage in Dainik Jagran & Prabhat Khabar* | *Featured story on Dilwado.com startup & engineering journey* |
+
+| 🏆 Hackathon Award Ceremony on Podium | 🛡️ AI & Cybersecurity Hands-On Workshop |
+| :---: | :---: |
+| <img src="assets/card-bit-prize-ceremony.png" width="100%" alt="Akash Kumar Singh BIT Mesra Hackathon Prize Ceremony on Podium" /> | <img src="assets/card-cybersecurity-workshop.png" width="100%" alt="Akash Kumar Singh Cybersecurity and AI Workshop Mentor" /> |
+| *Official prize ceremony at BIT Mesra main stage* | *Conducted hands-on technical workshop for 150+ students* |
+
+</div>
+
+---
+
+### 🏢 4. Startup Engineering, Platforms & Google Play Releases
+
+<div align="center">
+
+| 🏢 Founder & CEO: Dilwado.com (10K+ Users) | 📱 Production Architecture & Web Engine |
+| :---: | :---: |
+| <img src="assets/card-dilwado-founder.png" width="100%" alt="Akash Kumar Singh Founder and CEO at Dilwado.com Ranchi Jharkhand" /> | <img src="assets/card-dilwado-app.png" width="100%" alt="Dilwado Live Production App Interface and Booking Engine" /> |
+| *Hyper-local service & commerce platform across Jharkhand* | *Real-time booking, vendor management & order tracking* |
+
+| 📱 Google Play Store Published App (Uthoob) | 🏆 State Video & Tech Content 1st Prize |
+| :---: | :---: |
+| <img src="assets/card-uthoob-playstore.png" width="100%" alt="Akash Kumar Singh First Android App Published on Google Play Store Uthoob" /> | <img src="assets/card-reel-31k-win.png" width="100%" alt="Akash Kumar Singh State Technical Content 1st Prize Winner 31K Cash Award" /> |
+| *First native Android application launched on Google Play* | *Won ₹31,000 first prize in state technical media competition* |
+
+</div>
+
+---
+
+### 🥈 5. Creator Milestones & Verified Technical Credentials
+
+<div align="center">
+
+| 🥈 YouTube Silver Creator Play Button (100K+) | 📜 Official YouTube 100K Award Letter |
+| :---: | :---: |
+| <img src="assets/card-youtube-silver.png" width="100%" alt="Akash Kumar Singh YouTube Silver Creator Play Button 100K Subscribers" /> | <img src="assets/card-youtube-cert.png" width="100%" alt="Official YouTube Creator Award 100K Certificate Letter" /> |
+| *Official Silver Play Button & 400K+ community reach* | *Signed official recognition from YouTube Executive Leadership* |
+
+| 🥇 IIT Kharagpur NPTEL Java (86% Elite) | 🏫 Loyola Convent School Leadership Legacy |
+| :---: | :---: |
+| <img src="assets/card-nptel-java.png" width="100%" alt="Akash Kumar Singh IIT Kharagpur NPTEL Java 86 Percent Elite Certificate" /> | <img src="assets/card-school-leadership.png" width="100%" alt="Akash Kumar Singh Loyola Convent School Deputy Head Boy and Prefect" /> |
+| *Elite Top-Tier score in Advanced Java & OOP Systems* | *Elected Deputy Head Boy & House Prefect (Class of '21)* |
 
 </div>
 
