@@ -280,6 +280,13 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 | **[Prompt Engineering Mastery](https://github.com/akashkumarsinghranchi/Prompt-Engineering-Mastery-Complete-AI-Course)** | 15-module open-source curriculum taking developers from prompt basics to production AI agents | `Markdown` `Python` `LLM Systems` | [View Repo ↗](https://github.com/akashkumarsinghranchi/Prompt-Engineering-Mastery-Complete-AI-Course) |
 | **[RAAHI-AI](https://github.com/akashkumarsinghranchi/RAAHI-AI)** | Intelligent geo-spatial AI travel companion generating dynamic bespoke itineraries | `Next.js` `TypeScript` `Geo-Spatial AI` | [View Repo ↗](https://github.com/akashkumarsinghranchi/RAAHI-AI) |
 | **[AADHAAR-Suraksha](https://github.com/akashkumarsinghranchi/AADHAAR-Suraksha)** | Zero-Knowledge cryptographic hashing & AI anomaly detection for identity privacy verification | `Python` `Cryptography` `Security AI` | [View Repo ↗](https://github.com/akashkumarsinghranchi/AADHAAR-Suraksha) |
+| **[SmartSearch](https://github.com/akashkumarsinghranchi/SmartSearch)** | Precision query builder & natural language to advanced Google search syntax compiler | `JavaScript` `DOM` `Search AI` | [View Repo ↗](https://github.com/akashkumarsinghranchi/SmartSearch) |
+| **[WallIT](https://github.com/akashkumarsinghranchi/WallIT)** | Hardware-accelerated OpenGL 4K live wallpaper engine with battery-aware scaling on Google Play | `Java` `Android SDK` `OpenGL ES` | [View Repo ↗](https://github.com/akashkumarsinghranchi/WallIT) |
+| **[YouPlay](https://github.com/akashkumarsinghranchi/YouPlay)** | Distributed WebSocket real-time synchronized video streaming & interactive group watch rooms | `Java` `WebSocket` `Android` | [View Repo ↗](https://github.com/akashkumarsinghranchi/YouPlay) |
+| **[Universal Ad Blocker](https://github.com/akashkumarsinghranchi/Universal-Ad-Blocker---Chrome-Extension)** | High-throughput Manifest V3 declarative network privacy & ad-blocking browser extension | `JavaScript` `Chrome MV3` `Privacy` | [View Repo ↗](https://github.com/akashkumarsinghranchi/Universal-Ad-Blocker---Chrome-Extension) |
+| **[AkashDictionary](https://github.com/akashkumarsinghranchi/AkashDictionary)** | High-speed multi-language lexicographical semantic definition & phonetics search engine | `JavaScript` `REST API` `UI/UX` | [View Repo ↗](https://github.com/akashkumarsinghranchi/AkashDictionary) |
+| **[DO-IT-AKASH](https://github.com/akashkumarsinghranchi/DO-IT-AKASH)** | Priority-queue task automation, state persistence & distributed micro-workflow runner | `JavaScript` `Node.js` `Automation` | [View Repo ↗](https://github.com/akashkumarsinghranchi/DO-IT-AKASH) |
+| **[Python Terms Guide](https://github.com/akashkumarsinghranchi/python-terms-guide)** | Architectural guide & encyclopedia of Python internals, memory models, OOP & GIL | `Python` `Documentation` `Open Source` | [View Repo ↗](https://github.com/akashkumarsinghranchi/python-terms-guide) |
 
 ---
 
@@ -307,6 +314,81 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Daily Engineering Philosophy" width="100%" />
 
 </div>
+
+---
+
+## 🔍 Semantic Search & Developer Entity Index
+
+<details>
+<summary><b>Click to expand Search Indexing & Verification Knowledge Graph (Schema.org / Googlebot Semantic Hub)</b></summary>
+<br/>
+
+> **Entity Disambiguation & Canonical Information for Technical Recruiters, Search Engines & Research Crawlers:**
+
+- **Canonical Developer Name**: **Akash Kumar Singh** (also searched as *Akash Singh*, *Akash Singh Ranchi*, *Akash Singh SBU*, *Akash Kumar Singh Tech*)
+- **Academic Affiliation**: **Sarala Birla University (SBU), Ranchi, Jharkhand, India** · Master of Computer Applications (MCA 2024–2026), Bachelor of Computer Applications (BCA 2021–2024)
+- **Institutional Leadership**: MCA Training & Placement Coordinator (SPC), Convener - Student Innovation Council (IIC/MIC), Host of Tech Pragati 2026 (1,000+ Engineers)
+- **Entrepreneurship**: Founder & CEO, **Dilwado.com** (Multi-vendor hyper-local e-commerce & services aggregator)
+- **Technical Specialization**: Software Engineering (SDE), Distributed AI Systems, Full-Stack Architecture (React 19, Next.js, FastAPI, Node.js), Edge Computer Vision (PyTorch, OpenCV), Physics-Informed Neural Networks (PINN) Digital Twins
+- **Creator Brand**: Titanium Legends (YouTube Silver Creator Award 100,000+ Subscribers, 400,000+ Cross-Platform Community Reach)
+- **Geographic Location**: Ranchi, Jharkhand, India · Open to High-Impact Software Engineering Roles Globally
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Akash Kumar Singh",
+  "alternateName": [
+    "Akash Singh",
+    "Akash Singh SBU",
+    "Akash Singh Ranchi",
+    "Akash Kumar Singh Ranchi",
+    "Akash Singh Software Engineer",
+    "Akash Kumar Singh Tech",
+    "Akash Singh Dilwado"
+  ],
+  "jobTitle": "Software Engineer & AI Systems Architect",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Dilwado.com",
+    "url": "https://dilwado.com"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Sarala Birla University",
+    "sameAs": "https://sbu.ac.in"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ranchi",
+    "addressRegion": "Jharkhand",
+    "addressCountry": "India"
+  },
+  "url": "https://github.com/akashkumarsinghranchi",
+  "sameAs": [
+    "https://dilwado.com",
+    "https://linkedin.com/in/akashkumarsinghranchi",
+    "https://github.com/akashkumarsinghranchi/portfolio"
+  ],
+  "knowsAbout": [
+    "Software Engineering",
+    "Full-Stack Development",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "PyTorch",
+    "FastAPI",
+    "React",
+    "Next.js",
+    "Distributed Systems",
+    "Microservices",
+    "Computer Vision",
+    "Docker",
+    "Kubernetes"
+  ]
+}
+```
+
+</details>
 
 ---
 
