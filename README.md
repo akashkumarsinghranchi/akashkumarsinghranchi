@@ -37,6 +37,17 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 
 ---
 
+## ⚡ Current Focus & What I'm Exploring
+
+```
+🔭  Building:     Scaling Dilwado.com microservices & early-stage medical PINN models (EndoTwin)
+🌱  Researching:  In-browser neural inference (WebGPU + Qwen 2.5) & distributed agentic workflows
+💬  Ask Me About: Full-Stack React/Next.js architecture, FastAPI async backends, PyTorch vision
+⚡  Fun Fact:     Managed a 400K+ reach creator network on YouTube before completing university
+```
+
+---
+
 ## 📸 Proof & Leadership Gallery
 
 <div align="center">
@@ -55,6 +66,34 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 | :---: | :---: |
 | <img src="assets/card-dilwado-founder.png" width="100%" alt="Akash Kumar Singh Founder and CEO at Dilwado.com Ranchi Jharkhand" /> | <img src="assets/card-youtube-silver.png" width="100%" alt="Akash Kumar Singh YouTube Silver Creator Play Button 100K Subscribers" /> |
 | *Hyper-local service & commerce platform across Jharkhand* | *100K+ Official Creator Award & 400K+ Digital Community Reach* |
+
+</div>
+
+---
+
+## 📜 Verified Certifications & Honors
+
+| Credential / Certification | Issuing Organization | Honors & Score |
+| :--- | :--- | :---: |
+| **Elite Certification: Programming in Java** | **IIT Kharagpur (NPTEL)** | 🥇 **86% Score (Elite Top Tier)** |
+| **Bharatiya Antariksh Hackathon 2025** | **ISRO (Indian Space Research Org)** | 🛰️ **Certified Innovator** |
+| **Google Student Ambassador (GSA)** | **Google Developer Community** | 🌟 **Ranked Top 3 in Jharkhand** |
+| **Cybersecurity & Network Architecture** | **Cisco Networking Academy** | 🛡️ **Verified Certificate** |
+| **BIT Mesra Web3 Hackathon 2025** | **BIT Mesra** | 🏆 **2nd Prize Winner** |
+| **Google Ads & Search Specialist** | **Google Digital Academy** | 📈 **Certified Professional** |
+| **Problem Solving & Python Distinction** | **HackerRank** | 💻 **Gold Distinction** |
+
+---
+
+## 🐍 Contribution Activity & Snake Game
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashkumarsinghranchi/akashkumarsinghranchi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashkumarsinghranchi/akashkumarsinghranchi/output/github-contribution-grid-snake.svg" />
+  <img alt="Akash Kumar Singh GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/akashkumarsinghranchi/akashkumarsinghranchi/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -155,6 +194,16 @@ I am a **Software Engineer, Full-Stack Developer, and AI Systems Architect** bas
 2026  •  Elected Placement Coordinator for MCA at Sarala Birla University (SBU)
 2026  •  Scaling Dilwado.com to 10,000+ Active Users across Jharkhand
 ```
+
+---
+
+## 💬 Engineering Thought of the Day
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Daily Engineering Philosophy" width="100%" />
+
+</div>
 
 ---
 
